@@ -1,0 +1,34 @@
+# 虚拟环境（你的 .venv 文件夹）
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyCharm / JetBrains IDE 配置
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+Scratches and Consoles/
+.DS_Store
+
+# Python 打包缓存
+dist/
+build/
+*.egg-info/
+*.egg
+
+# 日志、临时文件
+*.log
+tmp/
+temp/
+.cache/
+.pytest_cache/
+
+# 系统文件
+Thumbs.db
+.DS_Store
